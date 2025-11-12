@@ -3,7 +3,7 @@ from flask import Flask
 
 app = Flask(__name__)
 
-BACKEND_URL = "http://backend:5000"  # Kubernetes service name
+BACKEND_URL = "http://backend:5000"
 
 @app.route('/')
 def proxy():
